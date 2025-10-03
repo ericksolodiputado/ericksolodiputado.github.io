@@ -1,1 +1,0 @@
-# ericksolodiputado.github.io
